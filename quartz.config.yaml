@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: github.com/scamemailco-alt/Legends-Of-Ixia.git
+  baseUrl: scamemailco-alt.github.io/Legends-Of-Ixia
   ignorePatterns:
     - private
     - templates
