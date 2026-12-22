@@ -1,0 +1,1 @@
+The [[Royal Advisor]] is the second-highest official in rank of the government.
