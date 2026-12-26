@@ -11,7 +11,7 @@ Welcome to Ixiapedia, the free encyclopedia for [[Ixians]].
 ## Where to start?
 ---
 
-> [!note] # **Featured Articles**
+>  # **Featured Articles**
 > - [[Ixia]]
 > - [[The Opal Citadel]]
 > - [[High King of Ixia]]
