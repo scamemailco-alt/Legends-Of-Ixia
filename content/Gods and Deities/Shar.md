@@ -1,0 +1,3 @@
+**Shar**, also known as **Mistress of the Night** and the **Lady of Loss**, is the [[deity|goddess]] of darkness and the night in the [[Faerûnian pantheon]] and the malevolent twin sister and counterpart to the goddess of the moon, [[Selûne]]. 
+
+Shar is the goddess of darkness, not only as the absence of light but also as the metaphorical darkness that dwelled in one's heart, mind, and soul. The domain of the Mistress of the Night was not only that of dark places, but of deeds done under darkness, of secrets, loss, hidden pain, and wanting to forget. She was also the creator of the [[Shadow Weave]], a dark counterpart and attack upon the [[Weave]] of [[Mystryl]] and her successors, before both of the Weaves fell into ruin during the [[Spellplague]].

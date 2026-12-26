@@ -1,0 +1,1 @@
+**Raw magic** is the basic essence of [[Magic]].
