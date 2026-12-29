@@ -1,13 +1,11 @@
 
 The Opal Citadel, formerly known as Idris, is the largest city in [[Ixia]]. 
-
-capital city of [[Ixia]]. It serves as the country's metropolis, housing more than 100,000 residents. It is the most populous city by urban area. The city is defined by it's unique cross shape. 
 ## Geography
 ---
 In lay on the south bank of the [[Copperhead River]]. To the North East are [[The Wolfcrag Mountains]].
 ## Government
 ---
-In 638 [[Age of the Gods|AM]], [[Arthur Pendragon]] was elected [[High King of Ixia]] of Ixia. Following this, Pendragon declared Ixia a [[Democratic Republic]], ending its reign as a [[Monarchy]]. 
+In [[Murus divinus|638 CE]], [[Arthur Pendragon]] was elected [[High King of Ixia]] of Ixia. Following this, Pendragon declared Ixia a [[Democratic Republic]], ending its reign as a [[Monarchy]]. 
 ## Trade
 ---
 The Opal Citadel's position on [[Copperhead River]] allowed the establishment of several protected trade routes with neighboring cities. It's resources include building materials, grains and produce, and scrolls and books. 

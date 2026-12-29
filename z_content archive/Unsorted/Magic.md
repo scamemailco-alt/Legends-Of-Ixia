@@ -1,0 +1,6 @@
+Magic is the ability possessed by some individuals to manipulate the ambient energies of the world to produce desired results, or so most thought. In the Realms, arcane magic was commonly referred to as "**the Art**", while divine magic was referred to as "**the Power**". In addition to granting spellcasting abilities, magic was an influential force in the Realms. It served as the source of energy for enchanted items, allowed Faerûnians to travel across [[Toril]] and through the extra-planar [[Cosmology]] and even shaped the physical landscape of the planet. The basic essence of magic was known as [[Raw magic]].
+
+The goddess [[Mystra]] controls the [[Weave]] which is the main medium for channeling the arcane energies of [[Toril]]. The goddess [[Shar]] controlled the [[Shadow Weave]], a dark and distorted imitation of the Weave which flowed in-between its empty space. [[Divine magic]] was drawn from specific deities.
+
+> "*It was an entreaty she had made so many nights before. And would again, for there was nothing so glorious as when the Art stirred in her and surged through her, and her mind and eyes flickered blue-white and alive with power...*"
+> — Jhessail Silvertree

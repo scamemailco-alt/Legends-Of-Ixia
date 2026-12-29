@@ -1,0 +1,1 @@
+The **sun** of [[Realmspace]], rarely also called **Sol**, is an enormous sphere of [[Fire|fire]] at the center of that [[Crystal sphere]], and the source of light and heat of the eight planets circling around it. In fact, the sun was so hot that any closer inspection was impossible for creatures not naturally immune to fire, even if [[Magic|magical]] aid was employed.

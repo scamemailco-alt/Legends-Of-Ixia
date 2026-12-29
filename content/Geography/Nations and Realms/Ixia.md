@@ -5,7 +5,7 @@
 Ixia took its name from the purple cormous plant, "Ixiarus", which is native to the region.
 ## Geography
 ---
-Ixia borders the nations of Murghôm and Semphar. It is generally considered to have a rich and vibrant landscape. 
+Ixia borders the nations of [[Murghôm]] and [[Semphar]]. It is generally considered to have a rich and vibrant landscape. 
 ### Geographical Features
 ---
 The landscape of the lands varied from the verdant fields along much the [[Trade Way]] to the dangerous badlands found north of the [[Citadel Remnants]]. 
@@ -27,9 +27,9 @@ The [[Gulf of Stars]] is vital to trade all throughout the Western Heartlands, l
 - [[Enchanted Woods]]
 #### Hills & Mountains
 
-- Dragon Perch Mountains
-- Twilight Hill
-- Opulent Mountains
+- [[Dragon Perch Mountains]]
+- [[Twilight Hill]]
+- [[Opulent Mountains]]
 
 ## Government
 ---
@@ -91,7 +91,7 @@ Ixia is home to a wide variety of species, traditions, and customs. The country 
 ---
 The everyday currency of the Realms consisted mainly of coins and trade bars. With few exceptions, the standard currency adopted throughout the Realms made use of gold, electrum, silver, and copper pieces. Copper, silver and electrum trade bars are available in 10, 25 and 50 gold piece (GP) denominations.
 
-Platinum pieces were discontinued in 346 [[Age of the Gods|AM]], being too costly to justify its output. It is now seen as a collectors item. 
+Platinum pieces were discontinued in [[Murus divinus|346 CE]], being too costly to justify its output. It is now seen as a collectors item. 
 
 [[The Bank of Ixia]] allows citizens to safely store their wealth, as well as take out loans. 
 
@@ -102,11 +102,11 @@ During the 3rd century, there was a surge in monster attacks. This lead to many 
 
 In the 6th century, citizens began to go missing at an alarming rate. At the same time, large obsidian spires began to appear all across Faerûn, all of which were heavily guarded by swarms of undead. More monsters began to invade the realms, and another surge of heroes was born anew. 
 
-Circa 635 [[Age of the Gods|AM]], an elven wizard, calling herself the [[Black Mage]], began the seizure of many Ixian cities, including [[Daggerford]], [[The Opal Citadel|Idriss]], and many more. Settlements that didn't bend to her will were lambasted with attacks, leaving several thousands dead across the realm. Without a proper government, the monarchy was unable, or unwilling, to stop her.  
+Circa 635 [[Murus divinus|AM]], an elven wizard, calling herself the [[Black Mage]], began the seizure of many Ixian cities, including [[Daggerford]], [[The Opal Citadel|Idriss]], and many more. Settlements that didn't bend to her will were lambasted with attacks, leaving several thousands dead across the realm. Without a proper government, the monarchy was unable, or unwilling, to stop her.  
 
-Around 636 [[Age of the Gods|AM]], a promising band of heroes emerged. They would later be regarded as the [[Saviors of Ixia]], but were unnamed at the time. The Saviors of Ixia's members have been expunged from public data to protect their anonymity, however, current [[High King of Ixia]], [[Arthur Pendragon]], was a known member according to [[Acquisitions Incorporated]]. They had stopped the seizure of [[Kirkwall]], and stopped a terrorist attack involving an ancient red dragon. 
+Around 636 [[Murus divinus|AM]], a promising band of heroes emerged. They would later be regarded as the [[Saviors of Ixia]], but were unnamed at the time. The Saviors of Ixia's members have been expunged from public data to protect their anonymity, however, current [[High King of Ixia]], [[Arthur Pendragon]], was a known member according to [[Acquisitions Incorporated]]. They had stopped the seizure of [[Kirkwall]], and stopped a terrorist attack involving an ancient red dragon. 
 
-The Saviors of Ixia confronted the Black Mage head on, Circa 636 [[Age of the Gods|AM]], leading their battle in the city of [[Havenwood]]. The heroes raised a psionic bridge to reach the [[Obsidian Citadel]], which housed the Black Mage's army. The battle lasted 3 days, with the Saviors of Ixia emerging victorious. 
+The Saviors of Ixia confronted the Black Mage head on, Circa 636 [[Murus divinus|AM]], leading their battle in the city of [[Havenwood]]. The heroes raised a psionic bridge to reach the [[Obsidian Citadel]], which housed the Black Mage's army. The battle lasted 3 days, with the Saviors of Ixia emerging victorious. 
 
 The Obsidian Citadel crashed into the [[Northern Barrens]], now known as the [[Citadel Remnants]]. The Citadel Remnants are classified as a restricted zone due to it's anomalous nature. When investigating the site, scientists [[Hernandez Ratio|Dr. Hernandez Ratio]] and [[Elijah Faustian|Dr. Elijah Faustian]] discovered a new element, [[Magestone]]. 
 

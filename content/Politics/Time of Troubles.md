@@ -1,8 +1,8 @@
-The **Time of Troubles** was a cataclysmic time period in the chronology of Faerûn. Taking place during the [[Age of the Gods|Age of Gods]], the Time of Troubles was a period during which the [[deities]] of [[Faerûn]] were forced to walk the earth in their mortal [[avatar]] forms. Several major deities died during the Time of Troubles (see Deaths, Ascensions, and Resurrections) and a handful of mortals rose to divinity
+The **Time of Troubles** was a cataclysmic time period in the chronology of Faerûn. Taking place during [[Murus divinus|130 MD]], the Time of Troubles was a period during which the [[deities]] of [[Faerûn]] were forced to walk the earth in their mortal [[avatar]] forms. Several major deities died during the Time of Troubles (see Deaths, Ascensions, and Resurrections) and a handful of mortals rose to divinity
 
 ## Etymology
 ---
-Other names that this cataclysmic period was known by included **the Arrival**, the **Avatar Crisis**, the **Godswar**, the **Time of the Avatars**, the **Fall of the Gods**, the **Divergence**, and the **Intervention of Ao.**
+Other names that this cataclysmic period was known by included **the Arrival**, the **Avatar Crisis**, the **Godswar**, the **Time of the Avatars**, the **Fall of the Gods**, and the **Intervention of Ao.**
 
 ## Summary
 ---

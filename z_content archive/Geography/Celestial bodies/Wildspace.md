@@ -1,0 +1,1 @@
+**Wildspace** is the empty vacuum between astronomical bodies inside a [[Crystal sphere]].

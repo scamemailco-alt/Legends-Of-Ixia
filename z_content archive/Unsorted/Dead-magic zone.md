@@ -1,0 +1,1 @@
+**Dead-magic zones**, collectively known as the **legacy of [[Helm]]**, were areas of space in which [[Magic]] ceased to function. They were one of the lasting effects of the [[Time of Troubles]].

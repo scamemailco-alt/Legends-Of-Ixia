@@ -1,0 +1,1 @@
+The **Infinite Staircase**, sometimes known to the inhabitants of [[Toril]] as the **Celestial Staircase** or the **Celestial Stairway**, is a network of pathways linking the [[Prime Material plane|Realms]] with the planes.

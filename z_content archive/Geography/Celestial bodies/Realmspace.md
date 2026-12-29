@@ -1,0 +1,4 @@
+**Realmspace** is the term used to describe the [[Toril|Torillian]] system and its surrounding environs within the [[Prime Material plane]]. To those on the surface of Toril, Realmspace was called the **Sea of Night**. Contained within a [[Crystal sphere]] suspended in the enormous expanse of the [[phlogiston]], Realmspace consisted of [[Wildspace]] (empty vacuum), a [[The sun|sun]], eight planets and their satellites, and a variety of asteroids, comets, and nebulae.
+
+> "There are worlds beyond worlds—cold, hot, light, dark, watery, and earthen. They all share one basic need—a need for heroes."
+> — Elminster Aumar

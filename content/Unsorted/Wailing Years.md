@@ -1,0 +1,1 @@
+The **Wailing Years**, also known as the **Plague Years**, was a cataclysmic time period in the chronology of [[Toril]] and [[Abeir]]. Taking place between [[Murus divinus|103 MD]] and [[Murus divinus|93 MD]], the Wailing Years was a period of ten years during which the effects of the [[Spellplague]] were at their worst.

@@ -1,0 +1,4 @@
+The **Shadow Weave**, also referred to as **The Dark Lady's Weave**, was a corrupting force of [[Magic]] similar to, based on, and dependent on the [[Weave]]. Like [[Shar]] herself, the Shadow Weave was a force based upon nothingness, a kind of "negative" magic derived from the places where mystic energies had been before being drawn in by the Weave. While the Weave could be considered a loose latticework running throughout reality, the Shadow Weave was the pattern formed by the negative space in between.
+
+> "The Dark Lady's Weave is the only true source of power. Servants of Mystra are restricted by their goddess, for Mystra has established limitations and the bounds of magic. Followers of the Dark Lady are subject to no such limitations."
+> — Oruana Drearon, (incorrect) monk of the Dark Moon

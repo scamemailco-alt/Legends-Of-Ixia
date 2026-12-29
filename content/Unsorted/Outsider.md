@@ -1,0 +1,1 @@
+**Outsiders** are any non-[[elemental]] creatures that originated on a [[plane]] other than the [[Prime Material Plane]].
