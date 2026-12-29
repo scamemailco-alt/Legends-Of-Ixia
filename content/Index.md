@@ -15,4 +15,5 @@ Welcome to Ixiapedia, the free encyclopedia for [[ixia|Ixians]].
 > - [[Ixia]]
 > - [[The Opal Citadel]]
 > - [[High King of Ixia]]
+> - [[Murus divinus|Our History]]
 
